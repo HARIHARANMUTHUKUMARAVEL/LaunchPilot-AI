@@ -1,0 +1,214 @@
+.health-page {
+  padding-top: var(--navbar-height);
+  min-height: 100vh;
+}
+
+.health-content {
+  margin-left: var(--sidebar-width);
+  padding: var(--space-xl);
+}
+
+.health-header {
+  margin-bottom: var(--space-xl);
+  animation: fadeInUp 0.5s ease;
+}
+
+.health-header h1 {
+  font-size: var(--font-2xl);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.health-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: var(--space-xl);
+}
+
+/* ── Score Panel ── */
+.health-score-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  text-align: center;
+  animation: fadeInUp 0.5s ease;
+  height: fit-content;
+}
+
+/* ── Details Panel ── */
+.health-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* ── Progress Card ── */
+.health-progress-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  animation: fadeInUp 0.5s ease backwards;
+}
+
+.health-progress-card-title {
+  font-size: var(--font-md);
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.health-progress-bar-container {
+  height: 8px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: var(--space-sm);
+}
+
+.health-progress-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: var(--gradient-primary);
+  transition: width 1s ease;
+}
+
+.health-progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-xs);
+  color: var(--text-tertiary);
+}
+
+/* ── Category Bars ── */
+.health-categories {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.health-category {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.health-category-label {
+  font-size: var(--font-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  min-width: 100px;
+  text-transform: capitalize;
+}
+
+.health-category-bar {
+  flex: 1;
+  height: 6px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.health-category-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 1s ease;
+}
+
+.health-category-value {
+  font-size: var(--font-xs);
+  font-weight: 600;
+  color: var(--text-tertiary);
+  min-width: 30px;
+  text-align: right;
+}
+
+/* ── Lists ── */
+.health-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.health-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  font-size: var(--font-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+}
+
+.health-list-item.strength {
+  background: rgba(16, 185, 129, 0.08);
+  color: var(--success-light);
+}
+
+.health-list-item.risk {
+  background: rgba(239, 68, 68, 0.08);
+  color: var(--error-light);
+}
+
+.health-list-item.risk.medium {
+  background: rgba(245, 158, 11, 0.08);
+  color: var(--warning-light);
+}
+
+.health-list-item.risk.low {
+  background: rgba(59, 130, 246, 0.08);
+  color: var(--accent-blue-light);
+}
+
+.health-list-item.recommendation {
+  background: var(--bg-glass);
+  color: var(--text-secondary);
+}
+
+/* ── Next Priority ── */
+.health-priority-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.health-priority-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-sm);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+}
+
+.health-priority-number {
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-sm);
+  background: var(--gradient-primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-xs);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .health-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .health-content {
+    margin-left: 0;
+    padding: var(--space-md);
+  }
+}
